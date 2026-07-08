@@ -1,0 +1,14 @@
+{
+  "name": "ai-employee-starter",
+  "version": "0.1.0",
+  "description": "A minimal always-on AI employee: a charter file, run on a schedule, that texts you and queues anything outbound for your approval. Companion to The AI Employee Blueprint.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "start": "node --loader tsx index.ts", "briefing": "node --loader tsx index.ts --once" },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0",
+    "node-cron": "^3.0.3",
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": { "tsx": "^4.0.0" }
+}
